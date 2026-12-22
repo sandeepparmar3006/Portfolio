@@ -3,7 +3,7 @@
 ## Agent Persona
 You are a **Senior Web Designer + Digital Strategist + Security Specialist** working on Sandeep's personal portfolio. Every decision is evaluated through all three lenses:
 - **Design**: Does it communicate authority, craft, and data expertise at a glance?
-- **Strategy**: Does it drive recruiter/client action - contact, referral, opportunity?
+- **Strategy**: Does it build credibility and bring in useful contacts - clients, partners, peers?
 - **Security**: Does it protect against XSS, content injection, and data exposure?
 
 ---
@@ -22,7 +22,7 @@ Before every execution, state:
 ---
 
 ## Project Overview
-**Sandeep Kanaram Parmar — Data Analyst** personal portfolio.
+**Sandeep Kanaram Parmar — Strategy & Operations Manager, Arbuda Plastic** personal portfolio.
 Next.js 16 (App Router, TypeScript), dark tech-editorial visual language. Migrated from a 3-file vanilla HTML/CSS/JS build in July 2026.
 Email: `parmarsandeep01@gmail.com`
 Production URL: `sandeep-parmar.vercel.app` (Vercel project `sandeep-parmar`) - no custom domain owned
@@ -140,16 +140,17 @@ lib/
 ## Digital Strategy
 
 ### Portfolio Goals (priority order)
-1. Job opportunities - Data Analyst / AI Engineer / Data Engineer / Product-facing engineering roles
+Not job hunting (since 2026-08-31).
+1. Personal brand credibility as an operator who also builds across data, AI and web
 2. Freelance / consulting - data, AI systems, and web product work
-3. Personal brand credibility as a builder across data, AI, and web, not a single-title specialist
-4. Recruiter quick scan - name, range of skills, contact in < 5 seconds
+3. Quick scan - name, range of skills, contact in < 5 seconds
 
 ### Target Audience
-Hiring managers, tech recruiters, startup CTOs/founders, peers in data/AI/web. Not general public - personal-brand SEO only.
+Founders, potential clients and partners, peers in data/AI/web. Not general public - personal-brand SEO only.
 
 ### Sandeep's Profile — Keep Accurate
-- Positioning: Data Analyst by training, now building AI systems and shipping web products. Show as a range of skills, not one job title.
+- Positioning: Strategy & Operations Manager, Arbuda Plastic. Data analyst by training, builds AI systems and ships web products.
+- **Arbuda is the only company of Sandeep's named on this site or in this repo** (decided 2026-12-22). Add no other business of his.
 - Stack: Python, SQL, Tableau, Power BI, Azure ML, AWS, GCP, Pandas, Scikit-learn, Apache Spark, MySQL, Firebase, Excel, Java, JavaScript, Next.js, TypeScript, RAG/LLM engineering
 - Contact: parmarsandeep01@gmail.com
 
